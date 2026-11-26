@@ -1,8 +1,8 @@
-# NeighbourAid – App Prototype
+# AgeMaxxing – App Prototype
 
 A clickable prototype for **Team Agemaxxing's** ENTR 2301 Innovation Challenge (Workbook #2, Part 9: MVP and Test Plan).
 
-NeighbourAid connects adults 65+ who struggle to walk and live alone with background-checked neighbours within 5 km, for everyday help like groceries, rides and light chores. It is **not** for emergencies (call 911).
+AgeMaxxing connects adults 65+ who struggle to walk and live alone with background-checked neighbours within 5 km, for everyday help like groceries, rides and light chores. It is **not** for emergencies (call 911).
 
 > This is a prototype, not a working app. Nothing is sent anywhere; the screens just show how the app would work.
 

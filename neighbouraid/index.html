@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>NeighbourAid – Prototype</title>
+<title>AgeMaxxing – Prototype</title>
 <style>
   :root {
     --teal: #0f766e;
@@ -237,11 +237,11 @@
 <body>
 
 <!-- ================= PHONE ================= -->
-<div class="phone" role="application" aria-label="NeighbourAid app prototype">
+<div class="phone" role="application" aria-label="AgeMaxxing app prototype">
   <div class="statusbar"><span>9:41</span><span>Calgary</span></div>
   <div class="topbar">
     <button class="icon-btn" id="backBtn" onclick="goBack()" style="visibility:hidden" aria-label="Go back">◀ Back</button>
-    <h1 id="title">NeighbourAid</h1>
+    <h1 id="title">AgeMaxxing</h1>
     <button class="icon-btn" onclick="toggleTextSize()" aria-label="Change text size">A+</button>
   </div>
 
@@ -319,7 +319,7 @@
   <!-- DONE / RATE -->
   <div class="screen" id="done">
     <p class="greeting">How did it go?</p>
-    <p class="sub">Your feedback keeps NeighbourAid safe.</p>
+    <p class="sub">Your feedback keeps AgeMaxxing safe.</p>
     <div class="card center" style="font-size:2em" id="stars">
       <button class="choice" style="display:inline-block;width:auto;font-size:0.6em" onclick="rate(this)">⭐</button>
       <button class="choice" style="display:inline-block;width:auto;font-size:0.6em" onclick="rate(this)">⭐⭐⭐</button>
@@ -349,7 +349,7 @@
   <!-- TEXT CHAT -->
   <div class="screen" id="chat">
     <div class="chat" id="chatLog">
-      <div class="msg them">Hi Mary! I'm Priya, a NeighbourAid helper. How can I help today?</div>
+      <div class="msg them">Hi Mary! I'm Priya, a AgeMaxxing helper. How can I help today?</div>
     </div>
     <div class="card">
       <p class="label" style="margin-top:0">Quick replies</p>
@@ -363,7 +363,7 @@
   <div class="screen" id="contact">
     <p class="greeting">Contact Us</p>
     <p class="sub">We'll help you use the app.</p>
-    <button class="big-btn primary" onclick="go('call', 'NeighbourAid Support')"><span class="emoji">☎️</span><span>Call support<small>Talk to a real person</small></span></button>
+    <button class="big-btn primary" onclick="go('call', 'AgeMaxxing Support')"><span class="emoji">☎️</span><span>Call support<small>Talk to a real person</small></span></button>
     <div class="card">
       <p class="label" style="margin-top:0">How to get help in 3 steps</p>
       <ol class="steps">
@@ -429,7 +429,7 @@
 
 <script>
   const titles = {
-    home: 'NeighbourAid', request: 'Request Help', searching: 'Request Help', found: 'Helper Found',
+    home: 'AgeMaxxing', request: 'Request Help', searching: 'Request Help', found: 'Helper Found',
     done: 'Rate Your Helper', virtual: 'Virtual Help', call: 'Calling', chat: 'Text Chat',
     contact: 'Contact Us', plan: 'My Plan', helpers: 'My Helpers'
   };
